@@ -1,0 +1,31 @@
+@import url('@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+');
+.group p{
+    font-family: "Merriweather", cursive ;
+}
+.group{
+    background-color: pink;
+    background: linear-gradient(135deg,pink,purple,greenyellow,red);
+    background-image: url("https://www.shutterstock.com/image-photo/sun-sets-behind-mountain-ranges-600nw-2479236003.jpg");
+    width:100vw;
+    height: 100vh;
+    color:white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    /* background-position: calc(-300px); */
+}
+/* BOX MODEL*/
+/* MARGIN ,PADDING,BORDER*/
+/* soli,double,dotted,dashed,groove*/
+#box{
+    border:2px solid red;
+    width:200px;
+    background-color: yellow;
+    border-radius: 20px;
+    padding: 30px;
+    /* padding: 10px 40px 80px 120px; */
+    /* px(smaller unit),(larger unit)% */
+/* margin:40%; */
+/* margin: 200px 0px 0px 500px; */    
+}
